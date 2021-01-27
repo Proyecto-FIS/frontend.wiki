@@ -33,6 +33,7 @@ desde los repositorios, donde podría a disposición de Travis CI los ficheros d
 el despliegue, a partir de ellos, Travis CI automatizará el proceso hasta desplegar nuestra
 aplicación en Heroku.
 
+
 ![figure-github-actions-docs](https://i.ibb.co/zZbRMZj/1.png)
 
 _Figura 1. Travis como método tradicional al uso de Github actions_
@@ -41,6 +42,7 @@ Frente a ello, surge por parte de github, **_Github actions_** , una herramienta
 realizar el mismo proceso ahorrándonos el paso intermedio de Travis, además de ofrecer
 funcionalidades adicionales. Y especificando todos los pasos con un simple fichero de
 configuración en formato. _yaml_.
+
 
 ![figure-github-actions-docs](https://i.ibb.co/4Mz7j26/2.jpg)
 
@@ -55,6 +57,7 @@ dentro del repositorio de github.
 _Github actions_ está totalmente integrado en github. Está construido integrando desde el Merge
 box hasta las pruebas de verificación. Y desde la interfaz de usuario a la API, como se puede ver
 en la siguiente figura.
+
 
 ![figure-github-actions-docs](https://i.ibb.co/vdc0NnG/3.png)
 
@@ -89,6 +92,7 @@ funcionalidad.
 Cuando terminamos de desarrollar y por tanto finalizamos esta feature, abrimos un pull request
 en github para compartir nuestros cambios.
 
+
 ![figure-github-actions-docs](https://i.ibb.co/y5w2HzV/5.png)
 
 _Figura 5. Github flow ( 2 )_
@@ -103,6 +107,7 @@ _Figura 6. Github flow ( 3 )_
 
 Teniendo claro la metodología a seguir a la hora de desarrollar dentro del proyecto, ¿en qué
 punto Github actions entra en juego?
+
 
 ![figure-github-actions-docs](https://i.ibb.co/Hnf58BD/7.png)
 
@@ -119,6 +124,7 @@ Existen tantas alternativas de configuración en github actions, que permite aut
 cualquier parte del proceso. Por ejemplo, si se quiere ejecutar un automatizado específico
 cuando una issue abierta, etiquetada de una forma concreta, se cierra.
 
+
 ![figure-github-actions-docs](https://i.ibb.co/68175kQ/8.png)
 
 _Figura 8. Github flow + actions ( 2 )_
@@ -128,6 +134,7 @@ recordatorios automatizados, basados en etiquetas o en revisores específicos. C
 pretende ilustrar que las acciones son capaces de automatizar workflows personalizados en
 cualquier punto del ciclo de vida del desarrollo del software, de manera directa desde el
 repositorio de github.
+
 
 ![figure-github-actions-docs](https://i.ibb.co/hDNXK84/9.png)
 
@@ -141,6 +148,7 @@ comando que ejecute un script de pruebas de software. En lugar de utilizar integ
 CD, como es el caso de Travis, con github actions puedes hacer los build entre otras
 funcionalidad, directamente en el repositorio github.
 
+
 ![figure-github-actions-docs](https://i.ibb.co/dDRWVyJ/10.png)
 
 _Figura 10. Github events (1)_
@@ -152,6 +160,7 @@ Ahora se muestra dónde podemos aplicar la automatización utilizando acciones d
 dentro del workflow de desarrollo de software. Se exponen de una manera más cercana cómo
 las acciones de github funcionan.
 
+
 ![figure-github-actions-docs](https://i.ibb.co/8xTtSfn/11.png)
 
 _Figura 11. Github events ( 2 )_
@@ -162,6 +171,7 @@ Las acciones de Github utilizan la sintaxis _yaml_ para definir los eventos, tra
 **_.github/workflows_**.
 
 Un evento desencadena automáticamente el workflow que contiene un trabajo.
+
 
 ![figure-github-actions-docs](https://i.ibb.co/ThNCKYZ/12.png)
 
@@ -176,6 +186,7 @@ comandos, cada vez que el código es _pusheado_. Github actions “checkea” el
 instala las dependencias de software y ejecuta "bats -v", para dar salida a la nueva versión del
 software.
 
+
 ![figure-github-actions-docs](https://i.ibb.co/W62F2G0/13.png)
 
 _Figura 13. Github events ( 4 )_
@@ -184,6 +195,7 @@ Con github actions, también puedes construir, probar y publicar a través de m�
 plataformas de sistemas operativos y lenguajes, todo dentro del mismo flujo de trabajo. Por
 ejemplo en este se hace uso de la última versión de Ubuntu, tal y como se especifica en el “runs-
 on”.
+
 
 ![figure-github-actions-docs](https://i.ibb.co/F56XmBT/14.png)
 
@@ -242,8 +254,8 @@ Para elegir la versión exacta de Node.js para construir y realizar los test uti
 
 ```
 strategy:
-matrix:
-node-version: [8.16.2, 10.17.0]
+  matrix:
+    node-version: [8.16.2, 10.17.0]
 ```
 Para instalar las dependencias utilizaremos _npm install_ , que instalará las dependencias
 especificadas en el archivo _package.json_ definido en la raíz del proyecto.
@@ -265,6 +277,7 @@ Coffaine.
 
 ### Visualización del estado de workflows
 
+
 ![figure-github-actions-docs](https://i.ibb.co/5YTktHT/16.png)
 
 _Figura 16. Estructura de Coffaine_
@@ -276,6 +289,7 @@ Debido a la estructura de este proyecto, como se puede ver en la Figura 16 , ten
 tener en cuenta las acciones para un repositorio de frontend, que será el que se comunique con
 el _API GATEWAY_ para acceder a los recursos proporcionados por cada microservicio. Por lo que
 se podrá ver es estado de los _workflows_ asociado al repositorio de frontend.
+
 
 ![figure-github-actions-docs](https://i.ibb.co/6sZmzXC/17.png)
 
@@ -299,12 +313,14 @@ _Figura 18. Workflow en repositorio de cada microservicio_
 Crear directorio _.github/workflows_ donde añadiremos los ficheros de configuración para cada
 una de las acciones.
 
+
 ![figure-github-actions-docs](https://i.ibb.co/2PKpgvg/19.png)
 
 #### Dockerfile
 
 Github podría encargarse de la build directamente, sin embrago, en nuestro caso hacemos uso
 de la definición de Dockerfile para que se realice el despliegue en Heroku utilizando Docker.
+
 
 ![figure-github-actions-docs](https://i.ibb.co/NKkjTH2/19-1.png)
 
@@ -318,14 +334,17 @@ variables de entorno como secretos de github para utilizarlas desde los scripts:
 - HEROKU_API_KEY
 - HEROKU_EMAIL
 
+
 ![figure-github-actions-docs](https://i.ibb.co/DGtWGk1/20.png)
 _Figura 20. Secretos de github_
+
 
 ![figure-github-actions-docs](https://i.ibb.co/YNwC0Ls/21.png)
 
 _Figura 21. Procedencia del secreto: Heroku_
 
 #### Girthub actions for Testing
+
 
 ![figure-github-actions-docs](https://i.ibb.co/Qr8kKm4/22.png)
 
@@ -336,6 +355,7 @@ un entorno con sistema operativo Ubuntu en la última versión disponible. Con e
 matrix” especificamos la versión concreta de node con la que queremos que se ejecuten los test.
 Y posteriormente detallamos los pasos a seguir en el job, en los que hacemos uso de las actions
 del Marketplace: “checkout” y “setup-node” con las versiones 2 y 1 respectivamente.
+
 
 ![figure-github-actions-docs](https://i.ibb.co/KrHc8WF/23.png)
 
@@ -350,6 +370,7 @@ tomarán del settings de github, definido como se indica en el apartado Variable
 
 
 #### Despliegue
+
 
 ![figure-github-actions-docs](https://i.ibb.co/FsHSDFv/24.png)
 
