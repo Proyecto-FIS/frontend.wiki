@@ -1,15 +1,6 @@
 # GITHUB ACTIONS
 
-## GRUPO 2
-
-## Fundamentos de Ingeniería del Software
-
-Proyecto: Coffaine
-
-## MÁSTER EN INGENIERÍA DEL SOFTWARE: GESTIÓN TI,
-
-## CLOUD Y DATOS
-
+## Coffaine. GRUPO 2. Fundamentos de Ingeniería del Software
 
 ## Contenido
 
@@ -218,42 +209,34 @@ una plantilla específica para node.js.
 ```
 # This workflow will do a clean install of node dependencies, build
 the source code and run tests across different versions of node
-```
-```
+
 name: Node.js CI
-```
-```
+
 on:
-push:
-branches: [ $default-branch ]
-pull_request:
-branches: [ $default-branch ]
-```
-```
+> push:
+>> branches: [ $default-branch ]
+> pull_request:
+>> branches: [ $default-branch ]
+
 jobs:
-build:
-```
-```
-runs-on: ubuntu-latest
-```
-```
-strategy:
-matrix:
-node-version: [10.x, 12.x, 14.x, 15.x]
-```
-```
-steps:
-```
+> build:
+
+> runs-on: ubuntu-latest
+
+> strategy:
+>>  matrix:
+>>> node-version: [10.x, 12.x, 14.x, 15.x]
+
+> steps:
 - uses: actions/checkout@v
 - name: Use Node.js ${{ matrix.node-version }}
-uses: actions/setup-node@v
-with:
-node-version: ${{ matrix.node-version }}
+> uses: actions/setup-node@v
+> with:
+>> node-version: ${{ matrix.node-version }}
 - run: npm ci
-
-
 - run: npm run build --if-present
 - run: npm test
+```
 
 Para elegir la versión exacta de Node.js para construir y realizar los test utilizaremos:
 
