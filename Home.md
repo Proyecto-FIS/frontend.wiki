@@ -250,15 +250,14 @@ especificadas en el archivo _package.json_ definido en la raíz del proyecto.
 
 ```
 steps:
-```
 - uses: actions/checkout@v
 - name: Use Node.js
-uses: actions/setup-node@v
-with:
-node-version: '12.x'
+  uses: actions/setup-node@v
+    with:
+      node-version: '12.x'
 - name: Install dependencies
-run: npm install
-
+  run: npm install
+```
 A continuación vemos el ejemplo concreto que aplicación de Github actions en el proyecto
 Coffaine.
 
