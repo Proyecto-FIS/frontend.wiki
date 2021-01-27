@@ -336,14 +336,16 @@ variables de entorno como secretos de github para utilizarlas desde los scripts:
 - HEROKU_API_KEY
 - HEROKU_EMAIL
 
-
+![figure-github-actions-docs](https://i.ibb.co/DGtWGk1/20.png)
 _Figura 20. Secretos de github_
 
+![figure-github-actions-docs](https://i.ibb.co/YNwC0Ls/21.png)
 
 _Figura 21. Procedencia del secreto: Heroku_
 
 #### Girthub actions for Testing
 
+![figure-github-actions-docs](https://i.ibb.co/Qr8kKm4/22.png)
 
 _Figura 22. Yaml configuration file to test app_
 
@@ -353,6 +355,7 @@ matrix” especificamos la versión concreta de node con la que queremos que se 
 Y posteriormente detallamos los pasos a seguir en el job, en los que hacemos uso de las actions
 del Marketplace: “checkout” y “setup-node” con las versiones 2 y 1 respectivamente.
 
+![figure-github-actions-docs](https://i.ibb.co/KrHc8WF/23.png)
 
 _Figura 23. Github Marketplace_
 
