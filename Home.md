@@ -42,7 +42,8 @@ desde los repositorios, donde podría a disposición de Travis CI los ficheros d
 el despliegue, a partir de ellos, Travis CI automatizará el proceso hasta desplegar nuestra
 aplicación en Heroku.
 
-![](https://i.ibb.co/zZbRMZj/1.png)
+![figure-github-actions-docs](https://i.ibb.co/zZbRMZj/1.png)
+
 _Figura 1. Travis como método tradicional al uso de Github actions_
 
 Frente a ello, surge por parte de github, **_Github actions_** , una herramienta que nos permiten
@@ -50,7 +51,8 @@ realizar el mismo proceso ahorrándonos el paso intermedio de Travis, además de
 funcionalidades adicionales. Y especificando todos los pasos con un simple fichero de
 configuración en formato. _yaml_.
 
-![](https://i.ibb.co/zZbRMZj/2.png)
+![figure-github-actions-docs](https://i.ibb.co/4Mz7j26/2.jpg)
+
 _Figura 2. Github actions_
 
 
@@ -63,7 +65,8 @@ _Github actions_ está totalmente integrado en github. Está construido integran
 box hasta las pruebas de verificación. Y desde la interfaz de usuario a la API, como se puede ver
 en la siguiente figura.
 
-![](https://i.ibb.co/zZbRMZj/3.png)
+![figure-github-actions-docs](https://i.ibb.co/vdc0NnG/3.png)
+
 _Figura 3. Integración de funcionalidades de github_
 
 _Github actions_ funciona de la misma manera que github, y como sirve de apoyo a todos los flujos
@@ -82,7 +85,8 @@ Este es un flujo de trabajo ligero y eficaz basado en ramas, comúnmente utiliza
 después nos servirá para ver cómo las acciones de github encajan en él.
 
 
-![](https://i.ibb.co/zZbRMZj/4.png)
+![figure-github-actions-docs](https://i.ibb.co/sgjmRX6/4.png)
+
 _Figura 4. Github flow (1)_
 
 El primer paso para cuando queremos hacer cambios en el código en nuestro repositorio de
@@ -94,20 +98,23 @@ funcionalidad.
 Cuando terminamos de desarrollar y por tanto finalizamos esta feature, abrimos un pull request
 en github para compartir nuestros cambios.
 
-![](https://i.ibb.co/zZbRMZj/5.png)
+![figure-github-actions-docs](https://i.ibb.co/y5w2HzV/5.png)
+
 _Figura 5. Github flow ( 2 )_
 
 Una vez revisada y aprobada la pull request, fusionamos esta rama en la rama principal, y luego
 eliminamos nuestra _feature branch_.
 
 
-![](https://i.ibb.co/zZbRMZj/6.png)
+![figure-github-actions-docs](https://i.ibb.co/WW07b69/6.png)
+
 _Figura 6. Github flow ( 3 )_
 
 Teniendo claro la metodología a seguir a la hora de desarrollar dentro del proyecto, ¿en qué
 punto Github actions entra en juego?
 
-![](https://i.ibb.co/zZbRMZj/7.png)
+![figure-github-actions-docs](https://i.ibb.co/Hnf58BD/7.png)
+
 _Figura 7. Github flow + actions (1)_
 
 La ventaja de las acciones de github es que en cualquier etapa de Github Flow se pueden aplicar
@@ -121,7 +128,8 @@ Existen tantas alternativas de configuración en github actions, que permite aut
 cualquier parte del proceso. Por ejemplo, si se quiere ejecutar un automatizado específico
 cuando una issue abierta, etiquetada de una forma concreta, se cierra.
 
-![](https://i.ibb.co/zZbRMZj/8.png)
+![figure-github-actions-docs](https://i.ibb.co/68175kQ/8.png)
+
 _Figura 8. Github flow + actions ( 2 )_
 
 Otro ejemplo sería para una pull request que está abierta y se quiere que se creen
@@ -130,7 +138,8 @@ pretende ilustrar que las acciones son capaces de automatizar workflows personal
 cualquier punto del ciclo de vida del desarrollo del software, de manera directa desde el
 repositorio de github.
 
-![](https://i.ibb.co/zZbRMZj/9.png)
+![figure-github-actions-docs](https://i.ibb.co/hDNXK84/9.png)
+
 _Figura 9. Github flow + actions ( 4 )_
 
 
@@ -141,7 +150,8 @@ comando que ejecute un script de pruebas de software. En lugar de utilizar integ
 CD, como es el caso de Travis, con github actions puedes hacer los build entre otras
 funcionalidad, directamente en el repositorio github.
 
-![](https://i.ibb.co/zZbRMZj/10.png)
+![figure-github-actions-docs](https://i.ibb.co/dDRWVyJ/10.png)
+
 _Figura 10. Github events (1)_
 
 Esto da máxima libertad para personalizar, ya que las acciones trabajan sobre una tarea
@@ -151,7 +161,8 @@ Ahora se muestra dónde podemos aplicar la automatización utilizando acciones d
 dentro del workflow de desarrollo de software. Se exponen de una manera más cercana cómo
 las acciones de github funcionan.
 
-![](https://i.ibb.co/zZbRMZj/11.png)
+![figure-github-actions-docs](https://i.ibb.co/8xTtSfn/11.png)
+
 _Figura 11. Github events ( 2 )_
 
 
@@ -161,8 +172,8 @@ Las acciones de Github utilizan la sintaxis _yaml_ para definir los eventos, tra
 
 Un evento desencadena automáticamente el workflow que contiene un trabajo.
 
+![figure-github-actions-docs](https://i.ibb.co/ThNCKYZ/12.png)
 
-![](https://i.ibb.co/zZbRMZj/12.png)
 _Figura 12. Github events ( 3 )_
 
 Los _jobs_ utilizan los _steps_ para controlar el orden de ejecución de las acciones. Estas acciones
@@ -174,8 +185,8 @@ comandos, cada vez que el código es _pusheado_. Github actions “checkea” el
 instala las dependencias de software y ejecuta "bats -v", para dar salida a la nueva versión del
 software.
 
+![figure-github-actions-docs](https://i.ibb.co/W62F2G0/13.png)
 
-![](https://i.ibb.co/zZbRMZj/13.png)
 _Figura 13. Github events ( 4 )_
 
 Con github actions, también puedes construir, probar y publicar a través de múltiples
@@ -183,14 +194,15 @@ plataformas de sistemas operativos y lenguajes, todo dentro del mismo flujo de t
 ejemplo en este se hace uso de la última versión de Ubuntu, tal y como se especifica en el “runs-
 on”.
 
+![figure-github-actions-docs](https://i.ibb.co/F56XmBT/14.png)
 
-![](https://i.ibb.co/zZbRMZj/14.png)
 _Figura 14. Github actions cross-platfom_
 
 y luego ver las comprobaciones de estado mostradas dentro de tu solicitud de extracción.
 
 
-![](https://i.ibb.co/zZbRMZj/15.png)
+![figure-github-actions-docs](https://i.ibb.co/Wf5hK7k/15.png)
+
 _Figura 15. Github pull request actions state_
 
 Con las acciones de github, se tiene la posibilidad de crear acciones propias o aprovechar
@@ -271,7 +283,8 @@ Coffaine.
 
 ### Visualización del estado de workflows
 
-![](https://i.ibb.co/zZbRMZj/16.png)
+![figure-github-actions-docs](https://i.ibb.co/5YTktHT/16.png)
+
 _Figura 16. Estructura de Coffaine_
 
 
@@ -282,7 +295,8 @@ tener en cuenta las acciones para un repositorio de frontend, que será el que s
 el _API GATEWAY_ para acceder a los recursos proporcionados por cada microservicio. Por lo que
 se podrá ver es estado de los _workflows_ asociado al repositorio de frontend.
 
-![](https://i.ibb.co/zZbRMZj/17.png)
+![figure-github-actions-docs](https://i.ibb.co/6sZmzXC/17.png)
+
 _Figura 17. Workflows en repositorio de frontend_
 
 #### Microservicios
@@ -292,7 +306,8 @@ entre los diversos grupos de trabajo, se ha configurado las actions de github de
 por lo tanto el estado de sus workflows son análogos a los de la siguiente figura.
 
 
-![](https://i.ibb.co/zZbRMZj/18.png)
+![figure-github-actions-docs](https://i.ibb.co/86GxBM2/18.png)
+
 _Figura 18. Workflow en repositorio de cada microservicio_
 
 ### Configuración
@@ -302,14 +317,15 @@ _Figura 18. Workflow en repositorio de cada microservicio_
 Crear directorio _.github/workflows_ donde añadiremos los ficheros de configuración para cada
 una de las acciones.
 
+![figure-github-actions-docs](https://i.ibb.co/2PKpgvg/19.png)
 
 #### Dockerfile
 
 Github podría encargarse de la build directamente, sin embrago, en nuestro caso hacemos uso
 de la definición de Dockerfile para que se realice el despliegue en Heroku utilizando Docker.
 
+![figure-github-actions-docs](https://i.ibb.co/NKkjTH2/19-1.png)
 
-![](https://i.ibb.co/zZbRMZj/19.png)
 _Figura 19. Definición del Dockerfile_
 
 #### Variables de entorno
@@ -350,6 +366,8 @@ tomarán del settings de github, definido como se indica en el apartado Variable
 
 #### Despliegue
 
+![figure-github-actions-docs](https://i.ibb.co/FsHSDFv/24.png)
+
 _Figura 24. Yaml configuration file to deploy app_
 
 En este caso, se define el script de despliegue, que se ejecutará cada vez que se realice un push
@@ -364,28 +382,3 @@ en Heroku. La acción funciona ejecutando los comandos asociados al despliegue d
 el shell a través de NodeJS. Para el correcto funcionamiento de esta acción es necesario indicar
 los valores que se recogen en el “with” en la configuración de los secretos del repositorio, como
 se indica en el apartado Variables de entorno.
-![figure-github-actions-docs](https://i.ibb.co/KrHc8WF/23.png)
-![figure-github-actions-docs](https://i.ibb.co/Qr8kKm4/22.png)
-![figure-github-actions-docs](https://i.ibb.co/YNwC0Ls/21.png)
-![figure-github-actions-docs](https://i.ibb.co/DGtWGk1/20.png)
-![figure-github-actions-docs](https://i.ibb.co/FsHSDFv/24.png)
-![figure-github-actions-docs](https://i.ibb.co/NKkjTH2/19-1.png)
-![figure-github-actions-docs](https://i.ibb.co/zZbRMZj/1.png)
-![figure-github-actions-docs](https://i.ibb.co/2PKpgvg/19.png)
-![figure-github-actions-docs](https://i.ibb.co/86GxBM2/18.png)
-![figure-github-actions-docs](https://i.ibb.co/6sZmzXC/17.png)
-![figure-github-actions-docs](https://i.ibb.co/5YTktHT/16.png)
-![figure-github-actions-docs](https://i.ibb.co/Wf5hK7k/15.png)
-![figure-github-actions-docs](https://i.ibb.co/F56XmBT/14.png)
-![figure-github-actions-docs](https://i.ibb.co/W62F2G0/13.png)
-![figure-github-actions-docs](https://i.ibb.co/ThNCKYZ/12.png)
-![figure-github-actions-docs](https://i.ibb.co/8xTtSfn/11.png)
-![figure-github-actions-docs](https://i.ibb.co/dDRWVyJ/10.png)
-![figure-github-actions-docs](https://i.ibb.co/hDNXK84/9.png)
-![figure-github-actions-docs](https://i.ibb.co/68175kQ/8.png)
-![figure-github-actions-docs](https://i.ibb.co/Hnf58BD/7.png)
-![figure-github-actions-docs](https://i.ibb.co/WW07b69/6.png)
-![figure-github-actions-docs](https://i.ibb.co/y5w2HzV/5.png)
-![figure-github-actions-docs](https://i.ibb.co/vdc0NnG/3.png)
-![figure-github-actions-docs](https://i.ibb.co/4Mz7j26/2.jpg)
-![figure-github-actions-docs](https://i.ibb.co/sgjmRX6/4.png)
