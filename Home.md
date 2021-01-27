@@ -1,6 +1,6 @@
 # GITHUB ACTIONS
 
-## Coffaine. GRUPO 2. Fundamentos de Ingeniería del Software
+## Coffaine. Grupo 2. Fundamentos de Ingeniería del Software
 
 ## Contenido
 
@@ -343,7 +343,7 @@ _Figura 20. Secretos de github_
 
 _Figura 21. Procedencia del secreto: Heroku_
 
-#### Girthub actions for Testing
+#### Github actions for Testing
 
 
 ![figure-github-actions-docs](https://i.ibb.co/Qr8kKm4/22.png)
