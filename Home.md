@@ -5,11 +5,11 @@
 ## Contenido
 
 
-- [Github actions](https://github.com/Proyecto-FIS/frontend/wiki#conceptos)
+- [Github actions](https://github.com/Proyecto-FIS/frontend/wiki#github-actions)
    - [Conceptos](https://github.com/Proyecto-FIS/frontend/wiki#conceptos)
    - [Uso específico para Node.js](https://github.com/Proyecto-FIS/frontend/wiki#uso-específico-para-nodejs)
-- [Github actions en Coffaine](https://github.com/Proyecto-FIS/frontend/wiki#conceptos)
-   - [Visualización del estado de workflows](https://github.com/Proyecto-FIS/frontend/wiki#conceptos)
+- [Github actions en Coffaine](https://github.com/Proyecto-FIS/frontend/wiki#github-actions-en-coffaine)
+   - [Visualización del estado de workflows](https://github.com/Proyecto-FIS/frontend/wiki#visualización-del-estado-de-workflows)
       - [Frontend común](https://github.com/Proyecto-FIS/frontend/wiki#frontend-común)
       - [Microservicios](https://github.com/Proyecto-FIS/frontend/wiki#microservicios)
    - [Configuración](https://github.com/Proyecto-FIS/frontend/wiki#configuración)
