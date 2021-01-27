@@ -1,6 +1,6 @@
 # GITHUB ACTIONS
 
-## Coffaine. Grupo 2. Fundamentos de Ingeniería del Software
+## FIS. Grupo 2. Proyecto Coffaine.
 
 ## Contenido
 
