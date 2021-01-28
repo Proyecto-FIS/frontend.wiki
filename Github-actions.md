@@ -5,19 +5,19 @@
 ## Contenido
 
 
-- [Github actions](https://github.com/Proyecto-FIS/frontend/wiki#github-actions)
-   - [Conceptos](https://github.com/Proyecto-FIS/frontend/wiki#conceptos)
-   - [Uso específico para Node.js](https://github.com/Proyecto-FIS/frontend/wiki#uso-específico-para-nodejs)
-- [Github actions en Coffaine](https://github.com/Proyecto-FIS/frontend/wiki#github-actions-en-coffaine)
-   - [Visualización del estado de workflows](https://github.com/Proyecto-FIS/frontend/wiki#visualización-del-estado-de-workflows)
-      - [Frontend común](https://github.com/Proyecto-FIS/frontend/wiki#frontend-común)
-      - [Microservicios](https://github.com/Proyecto-FIS/frontend/wiki#microservicios)
-   - [Configuración](https://github.com/Proyecto-FIS/frontend/wiki#configuración)
-      - [Repositorio](https://github.com/Proyecto-FIS/frontend/wiki#repositorio)
-      - [Dockerfile](https://github.com/Proyecto-FIS/frontend/wiki#dockerfile)
-      - [Variables de entorno](https://github.com/Proyecto-FIS/frontend/wiki#variables-de-entorno)
-      - [Github actions for Testing](https://github.com/Proyecto-FIS/frontend/wiki#github-actions-for-testing)
-      - [Despliegue](https://github.com/Proyecto-FIS/frontend/wiki#despliegue)
+- [Github actions](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#github-actions)
+   - [Conceptos](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#conceptos)
+   - [Uso específico para Node.js](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#uso-específico-para-nodejs)
+- [Github actions en Coffaine](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#github-actions-en-coffaine)
+   - [Visualización del estado de workflows](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#visualización-del-estado-de-workflows)
+      - [Frontend común](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#frontend-común)
+      - [Microservicios](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#microservicios)
+   - [Configuración](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#configuración)
+      - [Repositorio](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#repositorio)
+      - [Dockerfile](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#dockerfile)
+      - [Variables de entorno](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#variables-de-entorno)
+      - [Github actions for Testing](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#github-actions-for-testing)
+      - [Despliegue](https://github.com/Proyecto-FIS/frontend/wiki/Github-actions#despliegue)
 
 
 ## Github actions
